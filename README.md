@@ -4,7 +4,7 @@
 
 ## 在线试玩
 
-[点击这里在线游玩](https://你的用户名.github.io/tankj/)
+[点击这里在线游玩](https://samzhangxiaoliang-del.github.io/tank-battle/)
 
 ## 游戏特色
 
