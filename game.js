@@ -376,8 +376,11 @@ function generateMap() {
 }
 
 function drawMap() {
-      if (!map || map.length === 0) return;
-      for (let row = 0; row < ROWS; row++) {
+    if (!map || map.length === 0) return;
+    for (let row = 0; row < ROWS; row++) {
+        for (let col = 0; col < COLS; col++) {
+            const x = col * TILE_SIZE;
+            const y = row * TILE_SIZE;
 
             switch (map[row][col]) {
                 case TILE_BRICK:
